@@ -31,7 +31,9 @@ function App() {
   return (
     <div className="App">
       <div className="app-container">
-        <h1>Redux Saga App</h1>
+        <h1>ReactJS Application - Redux-saga middleware</h1>
+        <p>This project about very highlevel configuration required to configure redux-saga middleware in the react project.</p>
+        <p>This project having redux store with saga middleware and sample api integrated</p>
         <div className="data-container">
           {data ? (
             <div className="data">
